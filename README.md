@@ -12,7 +12,27 @@ Focused on **Cloud • DevOps • Network Engineering • Distributed Systems**
 - Research / system design projects
 - Open-source collaboration
 
-### Open Source badge that I got
+---
+
+## Open Source
+
+### Contributions
+
+**[meshery/meshkit](https://github.com/meshery/meshkit)**: the Go library shared by the components of [Meshery](https://github.com/meshery/meshery), a CNCF project
+- [#1198](https://github.com/meshery/meshkit/pull/1198) Durable publishing over NATS JetStream ![merged](https://img.shields.io/badge/merged-8957e5?style=flat-square)
+- [#1247](https://github.com/meshery/meshkit/pull/1247) Durable JetStream subscribe with a dead letter queue in the NATS handler ![merged](https://img.shields.io/badge/merged-8957e5?style=flat-square)
+
+**[HorizonRepublic/nestjs-jetstream](https://github.com/HorizonRepublic/nestjs-jetstream)**: a NATS JetStream transport for NestJS
+- [#123](https://github.com/HorizonRepublic/nestjs-jetstream/pull/123) First-class dead letter queue (DLQ) ![merged](https://img.shields.io/badge/merged-8957e5?style=flat-square)
+- [#96](https://github.com/HorizonRepublic/nestjs-jetstream/pull/96) Export the naming and subject helpers ![merged](https://img.shields.io/badge/merged-8957e5?style=flat-square)
+- [#177](https://github.com/HorizonRepublic/nestjs-jetstream/pull/177) Change the DLQ retention policy to Limits ![merged](https://img.shields.io/badge/merged-8957e5?style=flat-square)
+
+### Projects I own
+
+**[Village](https://github.com/everleepham/code-village-post)** · [website](https://everleepham.github.io/code-village-post/)
+A Claude Code plugin for beginners and junior developers: a post office of agents writes code in small, explained steps and waits for your approval on each one, with a live code map of what every task changes.
+
+### Badges
 <div><a href="https://cloud.layer5.io/user/5330829d-56bc-402f-8ea0-5c62730345b6?tab=badges&badge=first-design" alt="First Design" ><img width="175px" height="252px" src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="First Design" /></a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup><a href="https://badges.layer5.io">Get your own badge</a></sup></div>
 
 ---
